@@ -22,3 +22,9 @@ Estado de sequia y prediccion
 Analisis de mapas de agua subterranea
 
 Analisis de disponibilidad de agua
+
+
+APIs:
+
+http://www.wunderground.com/weather/api/d/docs?MR=1
+
