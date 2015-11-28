@@ -43,6 +43,8 @@ Small farms in Oregon: http://smallfarms.oregonstate.edu/
 
 http://smallfarms.cornell.edu/about/statistics-and-information-resources/
 
+http://www.fsa.usda.gov/FSA/stateoffapp?mystate=or&area=home&subject=landing&topic=landing
+
 
 Suelos EU: http://websoilsurvey.nrcs.usda.gov/app/WebSoilSurvey.aspx
 
@@ -58,3 +60,4 @@ Tools:
 
 Graph: https://plot.ly/javascript/
 
+Cesium: http://cesiumjs.org/demos/3DHarvestingPlanner.html
