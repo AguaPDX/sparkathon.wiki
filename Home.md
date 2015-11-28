@@ -35,6 +35,8 @@ USDA data: http://quickstats.nass.usda.gov/api
 
 AG Census: http://www.agcensus.usda.gov/
 
+http://openweathermap.org/api
+
 http://www.wunderground.com/weather/api/d/docs?MR=1
 
 National Ecological Observatory Network (NEON): http://www.neoninc.org/data-resources
