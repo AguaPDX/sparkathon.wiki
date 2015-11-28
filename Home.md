@@ -28,3 +28,6 @@ APIs:
 
 http://www.wunderground.com/weather/api/d/docs?MR=1
 
+Suelos EU: http://websoilsurvey.nrcs.usda.gov/app/WebSoilSurvey.aspx
+
+Suelos Mexico: http://www.inegi.org.mx/geo/contenidos/recnat/edafologia/
