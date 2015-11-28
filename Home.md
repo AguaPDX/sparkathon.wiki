@@ -2,11 +2,16 @@ Notas del sparkathon:
 
  http://sparkathon.devpost.com/ 
 
+Models from IBM: http://www.robdthomas.com/2015/11/the-calm-before-storm.html
+
+
 Ejemplos: 
 
 http://usdaapps.devpost.com/submissions?utm_source=Devpost+Weekly+Newsletter&utm_campaign=770f4e42f9-Hacker_11_12_15&utm_medium=email&utm_term=0_294421ffd0-770f4e42f9-225419861
 
 http://project-athena.com/#why-athena
+
+
 
 
 Ideas:
@@ -26,8 +31,30 @@ Analisis de disponibilidad de agua
 
 APIs:
 
+USDA data: http://quickstats.nass.usda.gov/api
+
+AG Census: http://www.agcensus.usda.gov/
+
 http://www.wunderground.com/weather/api/d/docs?MR=1
+
+National Ecological Observatory Network (NEON): http://www.neoninc.org/data-resources
+
+Small farms in Oregon: http://smallfarms.oregonstate.edu/
+
+http://smallfarms.cornell.edu/about/statistics-and-information-resources/
+
 
 Suelos EU: http://websoilsurvey.nrcs.usda.gov/app/WebSoilSurvey.aspx
 
 Suelos Mexico: http://www.inegi.org.mx/geo/contenidos/recnat/edafologia/
+
+Sequia USA: http://droughtmonitor.unl.edu/MapsAndData/GISData.aspx
+https://www.drought.gov/drought/content/products-current-drought-and-monitoring-drought-indicators/soil-moisture
+
+
+
+
+Tools: 
+
+Graph: https://plot.ly/javascript/
+
