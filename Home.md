@@ -1,4 +1,4 @@
-Idea propuesta:
+(Omar) Idea propuesta:
 
 Crear una aplicación con la cual podamos utilizar el GPS de un dispositivo móvil y atreves de su ubicación mostrar los datos climatologicos de su zona (por ejemplo en un radio de 10 km), mostrar temperatura, cantidad de dióxido de carbono, etc; A su ves la aplicación mostrara algunos consejos, por ejemplo si es un campesino, mostrarle los meses en los que podría sembrar o si su cosecha podrá crecer o no.
 
@@ -49,16 +49,19 @@ Analisis de disponibilidad de agua
 > Ultimately, all of this could be linked to data from our sensors of weather, irrigation and soil water tension at that same location, to confirm or adjust the model.
 
 
-APIs:
+APIs
 
+Agriculture:
 USDA data: http://quickstats.nass.usda.gov/api
 
 AG Census: http://www.agcensus.usda.gov/
 
+Climatologica:
 http://openweathermap.org/api
 
 http://www.wunderground.com/weather/api/d/docs?MR=1
 
+Suelos:
 Soil: http://casoilresource.lawr.ucdavis.edu/soilweb-apps
 
 National Ecological Observatory Network (NEON): http://www.neoninc.org/data-resources
