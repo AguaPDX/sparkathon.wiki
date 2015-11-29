@@ -39,6 +39,8 @@ http://openweathermap.org/api
 
 http://www.wunderground.com/weather/api/d/docs?MR=1
 
+Soil: http://casoilresource.lawr.ucdavis.edu/soilweb-apps
+
 National Ecological Observatory Network (NEON): http://www.neoninc.org/data-resources
 
 Small farms in Oregon: http://smallfarms.oregonstate.edu/
