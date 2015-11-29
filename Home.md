@@ -28,23 +28,22 @@ Analisis de mapas de agua subterranea
 
 Analisis de disponibilidad de agua
 
-{{ 
-Ideas for the Sparkathon ...
+> Ideas for the Sparkathon ...
 
-I think an attractive combination of data resources for us and for the judges would be soil data, weather data, and water resource data.
+> I think an attractive combination of data resources for us and for the judges would be soil data, weather data, and water resource data.
 
-California probably provides the best resources for all 3 data types.
+> California probably provides the best resources for all 3 data types.
 
-You know CIMIS as a source for weather data and for many crop-related derivatives. But there are probably many additional sources for weather and water data in CA that we could access.
+> You know CIMIS as a source for weather data and for many crop-related derivatives. But there are probably many additional sources for weather and water data in CA that we could access.
 
-A group at UC Davis has also been working to make an enormous volume of soil  data more accessible. Here's a link to their website and to a poster.
+> A group at UC Davis has also been working to make an enormous volume of soil  data more accessible. Here's a link to their website and to a poster.
 
-I think it might be very powerful to be able to query and display for a site (based on gps from a phone and/or lat and long): soil data, e.g. soil depth, available water holding capacity (AWHC), etc; climate data, e.g. historical rainfall, historical ETo, and historical growing degree days; weather data and crop data, e.g. rain fall to date, ETo to date, and growing degree days to date; then calculate and compare an estimate of crop coefficient to date, of crop water use to date, and of current and full-season irrigation requirements at a specified RDI.
+> I think it might be very powerful to be able to query and display for a site (based on gps from a phone and/or lat and long): soil data, e.g. soil depth, available water holding capacity (AWHC), etc; climate data, e.g. historical rainfall, historical ETo, and historical growing degree days; weather data and crop data, e.g. rain fall to date, ETo to date, and growing degree days to date; then calculate and compare an estimate of crop coefficient to date, of crop water use to date, and of current and full-season irrigation requirements at a specified RDI.
 
-Of course, that's a pretty ambitious list, and more might be added, but many subsets might be useful and impressive.
+> Of course, that's a pretty ambitious list, and more might be added, but many subsets might be useful and impressive.
 
-Ultimately, all of this could be linked to data from our sensors of weather, irrigation and soil water tension at that same location, to confirm or adjust the model.
-}}
+> Ultimately, all of this could be linked to data from our sensors of weather, irrigation and soil water tension at that same location, to confirm or adjust the model.
+
 
 APIs:
 
