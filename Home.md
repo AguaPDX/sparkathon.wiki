@@ -1,3 +1,7 @@
+Idea propuesta:
+
+Crear una aplicación con la cual podamos utilizar el GPS de un dispositivo móvil y atreves de su ubicación mostrar los datos climatologicos de su zona (por ejemplo en un radio de 10 km), mostrar temperatura, cantidad de dióxido de carbono, etc; A su ves la aplicación mostrara algunos consejos, por ejemplo si es un campesino, mostrarle los meses en los que podría sembrar o si su cosecha podrá crecer o no.
+
 Notas del sparkathon:
 
  http://sparkathon.devpost.com/ 
